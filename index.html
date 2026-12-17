@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laurent Klein · Gameplay &amp; AI Programmer</title>
+<meta name="description" content="Laurent Klein, gameplay and AI programmer. Unity/C#, C++.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--
+  Laurent: every block marked CONTENT is yours to rewrite.
+  Drafts are taken from your own READMEs and profile README.
+-->
+<div class="col">
+
+<header>
+  <div class="prompt">~/laurent-klein $ cat README.md</div>
+  <h1>Laurent Klein<i>_</i></h1>
+  <!-- CONTENT: intro -->
+  <p>Gameplay &amp; AI programmer. I build the systems that make a game world behave, and I write down how they work and where they broke.</p>
+  <div class="links"><a href="https://github.com/Schokolasbotter">github</a><a href="https://www.linkedin.com/in/laurentkleingamedev/">linkedin</a><a href="https://schokolasbotter.itch.io">itch.io</a></div>
+</header>
+
+<h2>Professional</h2>
+<!-- CONTENT: Lakelings -->
+<div class="entry">
+  <div class="meta">2025-02 → 2025-06 · Derailed Arts · Unity/C#</div>
+  <h3>Fish AI for The Lakelings</h3>
+  <p>My first professional role. I owned every fish in the game: movement, senses, decision-making, population control, and 3D navigation through a volume of water.</p>
+  <div class="kv"><span>movement</span><b>Laban Effort qualities</b><span>decisions</span><b>utility layer over an FSM</b><span>pathing</span><b>voxel grid + A*</b><span>shown at</span><b>Develop Brighton, Brilliant Indie Treasures</b></div>
+  <div class="call"><b>WHAT BROKE</b>A* through the voxelised lake hit 1–2 fps at full population. Fixed with coroutine step-limiting, abandon-and-retry, and swim-while-computing.</div>
+  <p class="go"><a href="https://schokolasbotter.github.io/case-studies/">read the full case study →</a></p>
+</div>
+
+<h2>Projects</h2>
+<!-- CONTENT: featured projects -->
+<div class="entry">
+  <div class="meta">BSc · year 2 · Unity/C# · sole programmer, team of 3</div>
+  <h3>Afterlife</h3>
+  <p>A first-person puzzle platformer where launch and dash spend a shared energy pool. The puzzle is never "can you reach it" but "can you afford to".</p>
+  <figure><img src="https://raw.githubusercontent.com/Schokolasbotter/Afterlife/main/gameplay_afterlife.gif" alt="Afterlife gameplay" loading="lazy"><figcaption>fig. traversal in Afterlife</figcaption></figure>
+  <p class="go"><a href="https://github.com/Schokolasbotter/Afterlife">code</a><a href="https://schokolasbotter.itch.io/afterlife">play</a></p>
+</div>
+
+<div class="entry">
+  <div class="meta">iOS · Unity/C# · solo, with a freelance artist and musician</div>
+  <h3>Mr Trampoline's Dance Mix</h3>
+  <p>Bounce to build a score multiplier. Launch high enough and a rhythm phase triggers: swipe the right directions or lose the whole multiplier.</p>
+  <div class="kv"><span>input</span><b>custom swipe detection</b><span>difficulty</span><b>10-tier dynamic scaling</b><span>backend</span><b>leaderboard over a REST API</b></div>
+  <figure><img src="https://raw.githubusercontent.com/Schokolasbotter/MrTrampoline/main/trampoline_gameplay.gif" alt="Mr Trampoline gameplay" loading="lazy"><figcaption>fig. bounce into rhythm phase</figcaption></figure>
+  <p class="go"><a href="https://github.com/Schokolasbotter/MrTrampoline">code</a><a href="https://schokolasbotter.itch.io/mr-trampolines-dance-mix">play</a></p>
+</div>
+
+<div class="entry">
+  <div class="meta">BSc · AI coursework · Unity/C# · NavMesh</div>
+  <h3>Office Simulation</h3>
+  <p>Workers manage their own needs. Both the threshold and the priority order of each stat are randomised per agent, so no two behave alike.</p>
+  <div class="call"><b>WHAT I'D CHANGE</b>Workers compete for the same station slot. It needs a real queue.</div>
+  <p class="go"><a href="https://github.com/Schokolasbotter/officeSimulation">code</a></p>
+</div>
+
+<div class="entry">
+  <div class="meta">MSc · maths for games · Unity/C# · team of 2</div>
+  <h3>Terrain generation</h3>
+  <p>Spectral synthesis (1/f^r frequency filtering) against Diamond-Square, plus two ways of mixing them: averaging keeps the silhouette, adding keeps the ridges.</p>
+  <figure><img src="https://raw.githubusercontent.com/Schokolasbotter/terrainGeneration/main/Assets/DiamondSquare.png" alt="Diamond-Square terrain" loading="lazy"><figcaption>fig. Diamond-Square heightmap</figcaption></figure>
+  <div class="call"><b>WHAT I'D CHANGE</b>Replace the O(n⁴) DFT with a real FFT. It caps resolution at 128×128.</div>
+  <p class="go"><a href="https://github.com/Schokolasbotter/terrainGeneration">code</a></p>
+</div>
+
+<div class="entry">
+  <div class="meta">2024 · Unity · HLSL compute</div>
+  <h3>Volumetric smoke</h3>
+  <p>No particles, no billboards: a voxel occupancy grid in a ComputeBuffer, ray-marched per pixel and broken up by animated Worley noise.</p>
+  <p class="go"><a href="https://github.com/Schokolasbotter/volumetric-smoke-raymarching">code</a></p>
+</div>
+
+<h2>Also built</h2>
+<!-- CONTENT: short list -->
+<ul class="rest">
+  <li><a href="https://github.com/Schokolasbotter/DogProtector">Dog Protector <span>twin-stick shooter with no guns, kills or lives</span></a></li>
+  <li><a href="https://github.com/Schokolasbotter/HeartTraveller">Heart Traveller <span>survival resource = upgrade currency</span></a></li>
+  <li><a href="https://github.com/Schokolasbotter/CloneGunner-ScoreSpace-GameJam">CloneGunner <span>7th, ScoreSpace Jam #16 · 72 h</span></a></li>
+  <li><a href="https://github.com/Schokolasbotter/blue-drifter-reimplementation">Blue Drifter study <span>re-implementation of Sokpop's design</span></a></li>
+  <li><a href="https://github.com/Schokolasbotter/procedural-dungeon">Procedural dungeon <span>random walkers + bitmask autotiling</span></a></li>
+  <li><a href="https://github.com/Schokolasbotter/cubic-spline-interpolation">Cubic splines <span>Bézier, Hermite, Catmull-Rom, B-spline</span></a></li>
+  <li><a href="https://github.com/Schokolasbotter/juce-dj-application">JUCE DJ app <span>C++ real-time audio</span></a></li>
+  <li><a href="https://github.com/Schokolasbotter/CplusplusGameProject">Fairground stall <span>C++ physics, no engine</span></a></li>
+</ul>
+
+<h2>About</h2>
+<!-- CONTENT: about -->
+<div class="about">
+  <p>Before games I was a high-voltage grid dispatcher, a job where a bad decision takes a region offline. I think about game systems the same way: understand the failure modes, make the state observable, and give the people operating it controls they can trust.</p>
+  <div class="kv"><span>degree</span><b>MSc Computer Games Programming, Goldsmiths</b><span>stack</span><b>Unity / C# · C++</b><span>status</span><b>open to gameplay &amp; AI roles</b></div>
+</div>
+
+<footer>EOF · <a href="https://github.com/Schokolasbotter">github</a> · <a href="https://www.linkedin.com/in/laurentkleingamedev/">linkedin</a> · <a href="https://schokolasbotter.itch.io">itch.io</a></footer>
+</div>
+</body>
+</html>
